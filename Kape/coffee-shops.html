@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Coffee Shops in Iloilo</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="page-header">
+  <div>
+    <h1>Coffee Shops in Iloilo</h1>
+    <p>Discover local cafés around Iloilo City</p>
+  </div>
+  <a href="index.html" class="back-btn">← Back to Home</a>
+</header>
+
+<!-- SEARCH & FILTER -->
+<section class="filter-bar">
+  <input 
+    type="text" 
+    id="searchInput" 
+    placeholder="Search coffee shop name..."
+    onkeyup="applyFilters()"
+  >
+
+  <select id="locationFilter" onchange="applyFilters()">
+    <option value="">All Locations</option>
+    <option value="La Paz">La Paz</option>
+    <option value="Atria">Atria</option>
+    <option value="Jaro">Jaro</option>
+  </select>
+</section>
+
+<!-- COFFEE SHOP LIST -->
+<section id="shop-list" class="grid"></section>
+
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+<script>
+  renderCoffeeShops(coffeeShops);
+</script>
+
+</body>
+</html>
